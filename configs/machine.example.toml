@@ -1,0 +1,131 @@
+# Where the simulator and the policies live on this machine.  Copy to configs/machine.toml and edit the paths
+# (or point NWYT_MACHINE at another file).  `python -m nwyt doctor` checks the result.
+#
+# Every entry names the Python interpreter of one environment.  For a policy, every other key is passed to its
+# worker as --key value; {suite} is replaced by the suite of the run (libero_10, libero_spatial, libero_object,
+# libero_goal) and {suite_dash} by the same with dashes (libero-10).  `env` sets environment variables.
+
+[sim.libero]
+python  = "/path/to/envs/sim/bin/python"
+adapter = "nwyt.envs.libero"
+env     = { PYTHONPATH = "/path/to/src/LIBERO", LIBERO_CONFIG_PATH = "/path/to/envs/sim/libero_config" }
+# blas_core = "SkylakeX"   # linear-algebra kernel of the simulator processes (the default; needs AVX-512).
+#                          # "Prescott" runs on every x86-64 CPU.  docs/running.md, "Repeatability"
+# options = { as_in_paper = true }   # the simulator as in the paper's runs where this repository is exact instead
+#                                    # (docs/running.md, "Differences from the paper's runs")
+
+[policy.oft]            # OpenVLA-OFT: scripts/setup_oft.sh, docs/policies.md
+python     = "/path/to/envs/oft/bin/python"
+worker     = "nwyt.policies.oft"
+checkpoint = "/path/to/checkpoints/openvla-7b-oft-finetuned-{suite_dash}"
+env        = { PYTHONPATH = "/path/to/src/LIBERO", LIBERO_CONFIG_PATH = "/path/to/envs/oft/libero_config" }
+
+# The other five policies of the paper: scripts/setup_<name>.sh and the checkpoint downloads are in docs/policies.md.
+#
+# [policy.pi0]
+# python     = "/path/to/envs/openpi/bin/python"
+# worker     = "nwyt.policies.openpi"
+# config     = "pi0_libero"
+# checkpoint = "/path/to/checkpoints/pi0_libero"
+# env        = { XLA_PYTHON_CLIENT_PREALLOCATE = "false", XLA_FLAGS = "--xla_gpu_enable_triton_gemm=false" }
+#
+# [policy.pi05]
+# python     = "/path/to/envs/openpi/bin/python"
+# worker     = "nwyt.policies.openpi"
+# config     = "pi05_libero"
+# checkpoint = "/path/to/checkpoints/pi05_libero"
+# env        = { XLA_PYTHON_CLIENT_PREALLOCATE = "false", XLA_FLAGS = "--xla_gpu_enable_triton_gemm=false" }
+#
+# [policy.groot]
+# python     = "/path/to/envs/groot/bin/python"
+# worker     = "nwyt.policies.groot"
+# checkpoint = "/path/to/checkpoints/GR00T-N1.7-LIBERO/{suite}"
+# # backbone = "/path/to/checkpoints/Cosmos-Reason2-2B"   # a local copy of the gated backbone
+# # overlay  = "/path/to/cache/groot_{suite}"
+#
+# [policy.cosmos]
+# python     = "/path/to/envs/cosmos/bin/python"
+# worker     = "nwyt.policies.cosmos"
+# checkpoint = "/path/to/checkpoints/Cosmos-Policy-LIBERO-Predict2-2B"
+# hf_cache   = "/path/to/checkpoints/cosmos_hf_cache/hub"
+#
+# [policy.rynn]
+# python     = "/path/to/envs/rynn/bin/python"
+# worker     = "nwyt.policies.rynn"
+# repo       = "/path/to/src/RynnVLA-002"
+# checkpoint = "/path/to/checkpoints/RynnVLA-002/VLA_model_256/{suite}"
+# tokenizer  = "/path/to/checkpoints/Lumina-mGPT-7B-768"
+
+# Other benchmarks.  A policy whose worker, environment or checkpoint differs on a benchmark has an entry named
+# "<policy>@<suite>"; --policy pi0 --suite vlabench takes [policy."pi0@vlabench"].
+#
+# VLABench and SimplerEnv: docs/benchmarks.md
+#
+# [sim.vlabench]
+# python  = "/path/to/envs/vlabench/sim/bin/python"
+# adapter = "nwyt.envs.vlabench"
+# render  = "gpu"
+#
+# [sim.simplerenv]
+# python  = "/path/to/envs/simplerenv/sim/bin/python"
+# adapter = "nwyt.envs.simplerenv"
+# render  = "gpu"
+# egl     = false
+# cuda    = true
+#
+# [policy."pi0@vlabench"]
+# python     = "/path/to/envs/vlabench/pi0/bin/python"
+# worker     = "nwyt.policies.openpi_vlabench"
+# config     = "pi0_ft_vlabench_primitive"
+# checkpoint = "/path/to/checkpoints/pi0-vlabench"
+# env        = { XLA_FLAGS = "--xla_gpu_deterministic_ops=true --xla_gpu_autotune_level=0", XLA_PYTHON_CLIENT_MEM_FRACTION = "0.24" }
+#
+# [policy."groot@simplerenv"]
+# python     = "/path/to/envs/simplerenv/groot/bin/python"
+# worker     = "nwyt.policies.groot_simplerenv"
+# checkpoint = "/path/to/checkpoints/GR00T-N1.7-SimplerEnv-Bridge"
+# repo       = "/path/to/src/Isaac-GR00T"
+#
+# RoboCasa and RoboCasa365: docs/robocasa.md
+#
+# [sim.robocasa]
+# python  = "/path/to/envs/cosmos-robocasa/bin/python"
+# adapter = "nwyt.envs.robocasa"
+# render  = "gpu"
+# options = { frames = "/path/to/runs/robocasa_frames" }   # pictures of the base runs, for exact repeats
+#
+# [sim.robocasa365]
+# python  = "/path/to/envs/sim365/bin/python"
+# adapter = "nwyt.envs.robocasa"
+# render  = "gpu"
+# options = { frames = "/path/to/runs/robocasa_frames" }
+#
+# [policy."cosmos@robocasa"]
+# python     = "/path/to/envs/cosmos-robocasa/bin/python"
+# worker     = "nwyt.policies.cosmos_robocasa"
+# checkpoint = "/path/to/checkpoints/Cosmos-Policy-RoboCasa-Predict2-2B"
+# hf_cache   = "/path/to/checkpoints/cosmos_hf_cache/hub"
+#
+# [policy."groot16@robocasa"]
+# python     = "/path/to/src/Isaac-GR00T-n1.6/.venv/bin/python"
+# worker     = "nwyt.policies.groot16_robocasa"
+# checkpoint = "/path/to/checkpoints/GR00T-N1.6-3B"
+#
+# [policy."groot16@robocasa365"]
+# python     = "/path/to/src/grootn16-robocasa/.venv/bin/python"
+# worker     = "nwyt.policies.groot16_robocasa"
+# checkpoint = "/path/to/checkpoints/grootn16_robocasa365/checkpoint-120000"
+#
+# [policy."pi0@robocasa365"]
+# python     = "/path/to/src/openpi-robocasa/.venv/bin/python"
+# worker     = "nwyt.policies.openpi_robocasa"
+# config     = "pi0_robocasa_pretrain_human300"
+# checkpoint = "/path/to/checkpoints/robocasa365_checkpoints/pi0/pi0_robocasa_pretrain_human300/multitask_learning/75000"
+# env        = { XLA_PYTHON_CLIENT_PREALLOCATE = "false", XLA_FLAGS = "--xla_gpu_enable_triton_gemm=false", OPENPI_DATA_HOME = "/path/to/cache/openpi" }
+#
+# [policy."pi05@robocasa365"]
+# python     = "/path/to/src/openpi-robocasa/.venv/bin/python"
+# worker     = "nwyt.policies.openpi_robocasa"
+# config     = "pi05_pretrain_human300"
+# checkpoint = "/path/to/checkpoints/robocasa365_checkpoints/pi05_pretrain_human300/multitask_learning/75000"
+# env        = { XLA_PYTHON_CLIENT_PREALLOCATE = "false", XLA_FLAGS = "--xla_gpu_enable_triton_gemm=false", OPENPI_DATA_HOME = "/path/to/cache/openpi" }

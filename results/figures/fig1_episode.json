@@ -1,0 +1,68 @@
+{
+  "camera": {
+    "azimuth_deg": -120.0,
+    "distance_m": 0.45,
+    "elevation_deg": -20.0,
+    "look_at": "midpoint of the hand and the nearest object at the step",
+    "render_px": 1024
+  },
+  "crop_px": [
+    1024,
+    777
+  ],
+  "frame_dpi": 600,
+  "frame_px": [
+    825,
+    626
+  ],
+  "frames": {
+    "approach": {
+      "crop_x0": 0,
+      "crop_y0": 12,
+      "file": "fig1_frame_approach.png",
+      "hand_to_nearest_object_m": 0.11728728092432604,
+      "nearest_object": "milk_1",
+      "step": 44
+    },
+    "carry": {
+      "crop_x0": 0,
+      "crop_y0": 132,
+      "file": "fig1_frame_carry.png",
+      "hand_to_nearest_object_m": 0.007948720989832627,
+      "nearest_object": "alphabet_soup_1",
+      "step": 112
+    },
+    "free": {
+      "crop_x0": 0,
+      "crop_y0": 36,
+      "file": "fig1_frame_free.png",
+      "hand_to_nearest_object_m": 0.17765354617686205,
+      "nearest_object": "milk_1",
+      "step": 32
+    },
+    "grasp": {
+      "crop_x0": 0,
+      "crop_y0": 0,
+      "file": "fig1_frame_grasp.png",
+      "hand_to_nearest_object_m": 0.016178458936026242,
+      "nearest_object": "alphabet_soup_1",
+      "step": 59
+    },
+    "release": {
+      "crop_x0": 0,
+      "crop_y0": 116,
+      "file": "fig1_frame_release.png",
+      "hand_to_nearest_object_m": 0.013740123426739262,
+      "nearest_object": "alphabet_soup_1",
+      "step": 187
+    }
+  },
+  "g": 59,
+  "init": 0,
+  "length": 315,
+  "policy": "oft",
+  "r": 187,
+  "success": true,
+  "suite": "libero_10",
+  "task": 0
+}

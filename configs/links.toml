@@ -1,0 +1,10 @@
+# Every public address of the project, in one place.
+title    = "Not Where You Think: Which Steps Matter to Robot Policies"
+arxiv_id = "2612.03212"
+paper    = "https://arxiv.org/abs/2612.03212"
+code     = "https://github.com/FlowerNeverFade/Not-Where-You-Think"
+site     = "https://not-where-you-think.github.io/"
+video    = "https://not-where-you-think.github.io/#film"
+# the data package (python -m nwyt data fetch): a URL below which the files of results/data_manifest.json lie
+# under their paths, or the URL of one .zip file of the package
+data     = "https://huggingface.co/datasets/FlowerNeverFade/Not-Where-You-Think/resolve/main"

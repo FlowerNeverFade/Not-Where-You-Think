@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nwyt"
+version = "0.1.0"
+description = "Breaking and fixing: two measures of which steps matter to a closed-loop robot policy"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy", "tomli; python_version < '3.11'"]
+
+[project.optional-dependencies]
+fix = ["torch"]
+paper = ["matplotlib", "scipy"]
+model = ["scipy"]
+test = ["pytest"]
+
+[project.scripts]
+nwyt = "nwyt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["nwyt*"]

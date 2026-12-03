@@ -1,0 +1,45 @@
+# Simulator environment for LIBERO (Python 3.8), pinned to the versions of the paper's runs.
+# Install with scripts/setup_sim_libero.sh, which also installs torch (CPU build; LIBERO loads its initial
+# states with torch.load) and LIBERO itself.
+absl-py==2.1.0
+antlr4-python3-runtime==4.9.3
+bddl==1.0.1
+cloudpickle==2.1.0
+cycler==0.12.1
+easydict==1.9
+einops==0.4.1
+etils==1.3.0
+evdev==1.7.1
+fonttools==4.55.3
+future==0.18.2
+glfw==1.12.0
+gym==0.25.2
+hydra-core==1.2.0
+imageio==2.35.1
+imageio-ffmpeg==0.5.1
+importlib_metadata==8.5.0
+importlib_resources==6.4.5
+kiwisolver==1.4.7
+llvmlite==0.36.0
+matplotlib==3.5.3
+mujoco==3.2.3
+numba==0.53.1
+numpy==1.22.4
+omegaconf==2.2.3
+opencv-python==4.6.0.66
+packaging==24.2
+pillow==10.4.0
+psutil==6.1.0
+pynput==1.7.7
+PyOpenGL==3.1.7
+pyparsing==3.1.4
+python-dateutil==2.9.0.post0
+python-xlib==0.33
+PyYAML==6.0.2
+robosuite==1.4.1
+scipy==1.10.1
+six==1.17.0
+termcolor==2.4.0
+tqdm==4.67.1
+typing_extensions==4.12.2
+zipp==3.20.2

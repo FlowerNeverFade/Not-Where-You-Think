@@ -1,0 +1,175 @@
+{
+  "contact_share_last": {
+    "share": 0.47658786670464254,
+    "tau_high_s": 0.4,
+    "tau_low_s": 0.0
+  },
+  "controller": {
+    "coefficients_closed_form": {
+      "a": 0.12599202511281982,
+      "a_prime": 0.20327374949278132,
+      "b": 0.5420633319807501,
+      "b_prime": 0.21011868907432005
+    },
+    "coefficients_recursion": {
+      "a": 0.12606762091000334,
+      "a_prime": 0.20330177335640706,
+      "b": 0.5418060718780677,
+      "b_prime": 0.21005321860847626
+    },
+    "first_step_share": 0.12599202511281982,
+    "other_controllers": [
+      {
+        "rate_hz": 20.0,
+        "steady_share": 0.35572723710812854,
+        "stiffness": 300.0
+      },
+      {
+        "rate_hz": 20.0,
+        "steady_share": 0.6452384523410344,
+        "stiffness": 1500.0
+      },
+      {
+        "rate_hz": 10.0,
+        "steady_share": 0.4677812674405103,
+        "stiffness": 150.0
+      },
+      {
+        "rate_hz": 40.0,
+        "steady_share": 0.1422060013092608,
+        "stiffness": 150.0
+      }
+    ],
+    "rate_hz": 20.0,
+    "steady_share": 0.26549050979673566,
+    "stiffness": 150.0
+  },
+  "exec_steps": {
+    "groot": 8,
+    "oft": 8,
+    "pi0": 5,
+    "pi05": 5
+  },
+  "failure_curve": {
+    "groot": {
+      "b0": -2.4508147476862363,
+      "b1": 0.30170383068810347,
+      "b2": 0.04952166316533546,
+      "branches": 1584
+    },
+    "oft": {
+      "b0": -3.5427702105475753,
+      "b1": 0.8546523156416745,
+      "b2": -0.011509802453112757,
+      "branches": 1649
+    },
+    "pi0": {
+      "b0": -2.7435896980538623,
+      "b1": 0.5411318054401301,
+      "b2": -0.005682189790230937,
+      "branches": 1445
+    },
+    "pi05": {
+      "b0": -3.4925734918498352,
+      "b1": 0.7127412723013671,
+      "b2": -0.031216678696536743,
+      "branches": 1662
+    }
+  },
+  "gain_push1": [
+    {
+      "mean": 0.16961851154810476,
+      "mean_by_policy": {
+        "groot": 0.16118939054923645,
+        "oft": 0.15927618018301026,
+        "pi0": 0.18067845000667246,
+        "pi05": 0.17267060462673114
+      },
+      "tau_high_s": 1.2,
+      "tau_low_s": 1.0
+    },
+    {
+      "mean": 0.09965102899586928,
+      "mean_by_policy": {
+        "groot": 0.09631492794233582,
+        "oft": 0.10812582763054022,
+        "pi0": 0.10112123541091698,
+        "pi05": 0.09549136503922843
+      },
+      "tau_high_s": 0.2,
+      "tau_low_s": 0.0
+    }
+  ],
+  "residual": {
+    "bound_units": 0.3,
+    "failure_misalignment_cm": [
+      2.7,
+      3.6
+    ],
+    "failure_misalignment_source": "as printed in Sec. S5.7: smallest and largest median, over OpenVLA-OFT and RynnVLA-002 on tasks 0 and 8, of the distance of the hand at the first failed closure on the second object from its median position, relative to the object, at the successful closures of the same policy and task",
+    "learned_source": "as printed in Sec. S5.7: smallest and largest mean absolute value of the trained residual per translation dimension (action units), over the windows of OpenVLA-OFT, pi0.5 and RynnVLA-002, late in training",
+    "learned_units": [
+      0.014,
+      0.027
+    ],
+    "windows": {
+      "approach": {
+        "cm_per_unit": 18.998297013480773,
+        "cm_per_unit_by_policy": {
+          "groot": 19.106241759379795,
+          "oft": 18.887118666235907,
+          "pi0": 18.524658764911972,
+          "pi05": 18.493218398480447
+        },
+        "shift_at_learned_cm": [
+          0.2659761581887308,
+          0.5129540193639809
+        ],
+        "start_steps_before_closure": 16,
+        "steps": 16,
+        "units_for_failure_misalignment": [
+          0.14211800131791494,
+          0.1894906684238866
+        ]
+      },
+      "free": {
+        "cm_per_unit": 5.781056310609892,
+        "cm_per_unit_by_policy": {
+          "groot": 6.223288300215935,
+          "oft": 5.618020384742769,
+          "pi0": 5.864428724769208,
+          "pi05": 5.886009845135429
+        },
+        "shift_at_learned_cm": [
+          0.08093478834853848,
+          0.1560885203864671
+        ],
+        "start_steps_before_closure": 48,
+        "steps": 16,
+        "units_for_failure_misalignment": [
+          0.4670426743715898,
+          0.6227235658287864
+        ]
+      },
+      "grasp": {
+        "cm_per_unit": 9.737715205648264,
+        "cm_per_unit_by_policy": {
+          "groot": 9.737715205648264,
+          "oft": 9.737715205648264,
+          "pi0": 9.5288531675494,
+          "pi05": 9.538512660278949
+        },
+        "shift_at_learned_cm": [
+          0.1363280128790757,
+          0.26291831055250314
+        ],
+        "start_steps_before_closure": 8,
+        "steps": 8,
+        "units_for_failure_misalignment": [
+          0.2772724343420818,
+          0.36969657912277576
+        ]
+      }
+    }
+  }
+}

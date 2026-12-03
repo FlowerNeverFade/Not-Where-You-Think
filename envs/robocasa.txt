@@ -1,0 +1,3 @@
+# Packages that the RoboCasa fork imports and the lock file of cosmos-policy does not hold.
+# scripts/setup_robocasa.sh installs them into the Cosmos Policy environment (Python 3.10).
+lxml==6.1.3

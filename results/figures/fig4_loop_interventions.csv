@@ -1,0 +1,13 @@
+intervention,policy,push_start_s,model_pp,measured_pp
+correction_x2,oft,1.2,-13.3,-10.0
+correction_x2,oft,0.6,-5.0,0.9
+correction_x2,pi05,1.2,-5.8,-2.0
+correction_x2,pi05,0.6,-3.5,-2.0
+stiffness_300,oft,1.2,2.7,-5.4
+stiffness_300,oft,0.6,0.0,2.0
+stiffness_300,pi05,1.2,0.3,-1.9
+stiffness_300,pi05,0.6,-1.0,-4.1
+stiffness_600,oft,1.2,4.6,0.0
+stiffness_600,oft,0.6,1.3,2.1
+stiffness_600,pi05,1.2,1.3,0.0
+stiffness_600,pi05,0.6,-2.2,4.8

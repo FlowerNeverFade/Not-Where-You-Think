@@ -1,0 +1,1605 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2100,
+      "sha256": "d76805a567d03d666e65e38c557ccf673cf44d47b38a8e6d90379747bd98e0e6"
+    },
+    {
+      "path": "breaking/README.md",
+      "bytes": 8573,
+      "sha256": "2808b7d6df23624f0b694ecc9cde743f906a8acc664ef52e070f9669d3becdb7"
+    },
+    {
+      "path": "breaking/libero_10_branches.csv.gz",
+      "bytes": 860316,
+      "sha256": "5227cf0aa288c8132cb7619dd2649b58bf562d93cec7dcf2a0029f20a541709d"
+    },
+    {
+      "path": "breaking/libero_10_sweep_branches.csv.gz",
+      "bytes": 662570,
+      "sha256": "a76f6dc9b0e4c000f848142ebe53a3f791f4d2a5f06bdac49486527abd3ced00"
+    },
+    {
+      "path": "breaking/libero_10_wam_starts.csv.gz",
+      "bytes": 34382,
+      "sha256": "4ce2a8a4859f7cb67d7d3eaca5f2c85a099c20f4eb52528c37787ccc3f02b2b1"
+    },
+    {
+      "path": "breaking/libero_goal_branches.csv.gz",
+      "bytes": 177084,
+      "sha256": "ed5b8b979fab2156aa901602ba7dcc33a46c6ddcd4adf5ebe8c43b0004fa2484"
+    },
+    {
+      "path": "breaking/libero_object_branches.csv.gz",
+      "bytes": 266514,
+      "sha256": "7e258c85361044bc39ae3500f2e588a98f21309d0ff7095f89a87da64bdfadaa"
+    },
+    {
+      "path": "breaking/libero_spatial_branches.csv.gz",
+      "bytes": 218119,
+      "sha256": "521977e2a7ece018d6db680b683fd4c4c697a25665d4db81c6753e388a12dae6"
+    },
+    {
+      "path": "breaking/robocasa365_branches.csv.gz",
+      "bytes": 150077,
+      "sha256": "c76c264c8606a0bc5a69888905ea011dddb97d9198054d4389dab2d09e771d23"
+    },
+    {
+      "path": "breaking/robocasa_branches.csv.gz",
+      "bytes": 122615,
+      "sha256": "67c0d44a74fe4c25a428614254e324d42413b2c567a11b5ef3a18eb015576251"
+    },
+    {
+      "path": "breaking/simplerenv_branches.csv.gz",
+      "bytes": 12591,
+      "sha256": "94053d26c06014cf07115e3d4d1ab2c943be14690bded952387980ff067d5ff1"
+    },
+    {
+      "path": "breaking/vlabench_branches.csv.gz",
+      "bytes": 145777,
+      "sha256": "d5923932e784eefb40bf5ccc657bec4aa908063b60964da311c9be08ab194c02"
+    },
+    {
+      "path": "fixing/README.md",
+      "bytes": 8579,
+      "sha256": "73d5df34b7a616af458880273ed605f7fb6f492cee2fe00bffd64441cb81f72f"
+    },
+    {
+      "path": "fixing/libero_10_rollouts.csv.gz",
+      "bytes": 1186006,
+      "sha256": "b8621f4b6b592baf0d39a7a6d60be23375adf64fd4ffa11a5d00cb277030ac38"
+    },
+    {
+      "path": "fixing/libero_10_rollouts_held_noise.csv.gz",
+      "bytes": 861476,
+      "sha256": "3bca106a2af77d6e2f7fb9ae57f21895aeddadf5607b41cb264bc9eae4f79e46"
+    },
+    {
+      "path": "fixing/libero_10_windows.csv.gz",
+      "bytes": 145838,
+      "sha256": "90737db6103ee0d61ed7b59d90b818989d696485ac2b231bd48c71b7244ae7e8"
+    },
+    {
+      "path": "model/README.md",
+      "bytes": 5610,
+      "sha256": "4fd42fdfc96360c6c7a57e9488e90e811b186e1d75b8c6899df6ccecd2504d4d"
+    },
+    {
+      "path": "model/probe_queries_oft.csv",
+      "bytes": 241950,
+      "sha256": "d4256390fb8e647dbd572b2eb03651d6a8f3dca9ad5530e445af92ee90c29323"
+    },
+    {
+      "path": "model/pushed_branches.csv.gz",
+      "bytes": 1069010,
+      "sha256": "9d9a52f3057541b9c668221d7ec18643d6940fafd5bf671eedcd48ec66cb8592"
+    },
+    {
+      "path": "model/pushed_queries.csv.gz",
+      "bytes": 3236131,
+      "sha256": "f2f7c64514203f72d1007b2134fdc1028b8e5a3626f48205b5425e6061683b6b"
+    },
+    {
+      "path": "realrobot/README.md",
+      "bytes": 5772,
+      "sha256": "b006fdde89191c8ea8ad2c2be4212d005c1a5d888d35430a160cd5a846a30ad5"
+    },
+    {
+      "path": "realrobot/rollouts.csv",
+      "bytes": 44787,
+      "sha256": "8c2ae3e58941a556cbb4f34c3ac3521aa21fe70c4b6fbe6d21ddcf0851ac31d0"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p01_r1.mp4",
+      "bytes": 782830,
+      "sha256": "d0283f3c678917ead9b826e624f5262b4e1752992f7497e3d327717d0753752d"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p01_r2.mp4",
+      "bytes": 651195,
+      "sha256": "4a89152997559730c775c12d5c537569318f493a0cab48f336da2d3dd2e7d45b"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p01_r3.mp4",
+      "bytes": 765221,
+      "sha256": "f064b7fb44dfc53108c6172a90e7660e72e3fecff6799a275f2c29810aaceee1"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p02_r1.mp4",
+      "bytes": 579927,
+      "sha256": "f2f7025bf7c760207412209e2446c9665596d86b44ecc28934fed72995f4a597"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p02_r2.mp4",
+      "bytes": 588976,
+      "sha256": "215dbd42ef281d86d7d972258e3109313a885c9d81fd2599805ec49303c9c45b"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p02_r3.mp4",
+      "bytes": 555992,
+      "sha256": "4c6b374b0ca3206308769f014be579af606c7015990e6f234e82db1eef1d15eb"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p03_r1.mp4",
+      "bytes": 586993,
+      "sha256": "c08d7225d328d3fe86013aa48320fcdecc5d5a8297ad57ce2617ebcd81c5ec4c"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p03_r2.mp4",
+      "bytes": 469858,
+      "sha256": "f38b83c72c17e9d126c56ec1cf38b5ef9095b3055dfc7f736bbb4efb0bbc6241"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p03_r3.mp4",
+      "bytes": 753884,
+      "sha256": "f2b6f5bb5002526d7afb3e66b6cb9628d074d1e79dc2275c26d6546581939e52"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p04_r1.mp4",
+      "bytes": 581082,
+      "sha256": "82508c02c405cf6f4b6aa99bfda346b4bf6301836c77e1fc5b911af70e07b8a7"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p04_r2.mp4",
+      "bytes": 594932,
+      "sha256": "f7dc2bc47f65db34c87ca8344dfcedeb4c8938a169a3b756dfa793f365b4ab9a"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p04_r3.mp4",
+      "bytes": 540722,
+      "sha256": "391fdc1ffc53b79a90d5dfd3ce612bc7b4b071aab28861a65ceab3200cfbd40a"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p05_r1.mp4",
+      "bytes": 676470,
+      "sha256": "ec169349ce2ce1c7f1c7a9728343e39386b50d1389d1c5f63b1e8a35c87c9973"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p05_r2.mp4",
+      "bytes": 1060420,
+      "sha256": "e50295f1fe9452c9c90ca76f3aa5fb6940d457b5af46ed7b6431540de325b1ed"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p05_r3.mp4",
+      "bytes": 493182,
+      "sha256": "c460643207b1a7bea570e95b18d6fefafd9b6f7f6a9ec1eb0ebf9a4786b89abe"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p06_r1.mp4",
+      "bytes": 358971,
+      "sha256": "def8280a6e242f14ce9b4dd211ad33c0085815b05c5063cc9b704b98643f5766"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p06_r2.mp4",
+      "bytes": 395849,
+      "sha256": "456b8e40acab55ff13614367d74673b1c1c18914ac04b56d8488eb8607205674"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p06_r3.mp4",
+      "bytes": 626121,
+      "sha256": "b09cc9c301e8315423357cd1b8ed945d491f72b496ec9ee89deb18cfda417598"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p07_r1.mp4",
+      "bytes": 987127,
+      "sha256": "c7ca3e4cac18d8bf17726956b5976b8e6780cdb34c34f07b83cab147e5b9cdcb"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p07_r2.mp4",
+      "bytes": 426721,
+      "sha256": "5a3171c38596baf112c76768600d2d8fab76138ee668fdb4360198f3668b5123"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p07_r3.mp4",
+      "bytes": 328819,
+      "sha256": "854ee37ba1707b6572d9c06074045885e5df5ebb58607360b4c6618a2bb3dbc9"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p08_r1.mp4",
+      "bytes": 588808,
+      "sha256": "ca0575c9fa6ae5bb1a8db7722285f86db15ec17a3ee828a664fa35d4822fda41"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p08_r2.mp4",
+      "bytes": 303712,
+      "sha256": "09258b83c720730d469486fda71410f1eb2f334435fa26a3db63e34ebfb27032"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/approach_p08_r3.mp4",
+      "bytes": 390624,
+      "sha256": "99da85679d6e28a1068e3174869fca953de10a44d2fbd58b67b39cdd3d6a49aa"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p01_r1.mp4",
+      "bytes": 511863,
+      "sha256": "8a083c408d5336584f6e8593434d3d8d9611910c35ec3c653eb05765895ae77a"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p01_r2.mp4",
+      "bytes": 524024,
+      "sha256": "4b0e9a53156b2797339dd084d758178124806ba646466af06e17ddff17fd28e2"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p01_r3.mp4",
+      "bytes": 541123,
+      "sha256": "c944d183923a8dce24df0e257dd8563cf92c090bfe97c7bce54c2b64ccc7364e"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p02_r1.mp4",
+      "bytes": 690588,
+      "sha256": "1187a04f3a4618d49fa64b6cd3b90d685c8f5f805025e314f185bba677894771"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p02_r2.mp4",
+      "bytes": 621871,
+      "sha256": "0981aa373c345d87d1b7affb13469278454a2584922f155cfa03af272f04490c"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p02_r3.mp4",
+      "bytes": 581041,
+      "sha256": "82314c150c24b49b46eba8df63b2e5677693b9c07fde7051b0aae2e8b69343ec"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p03_r1.mp4",
+      "bytes": 630533,
+      "sha256": "954ab11ce98a0da6bd4a4674eaaf1509b0dd203952b4283fc09b25277e64e598"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p03_r2.mp4",
+      "bytes": 489365,
+      "sha256": "644454011833c06b0856f3f7caecd4f1ae0f110bcc2b0f28b4467d0314621216"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p03_r3.mp4",
+      "bytes": 461451,
+      "sha256": "337a98935febf6030f82f2bbb2505bdbf4740b886ee5359974d8b3b99e44b15c"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p04_r1.mp4",
+      "bytes": 596191,
+      "sha256": "ee389c905ab7871466fdccff5cbb1a96a66427b013f996a831a301c5fa675072"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p04_r2.mp4",
+      "bytes": 499093,
+      "sha256": "509e49df5a96a67469976d19864410b5aae378293a7510e73bf0375ab3c69970"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p04_r3.mp4",
+      "bytes": 629415,
+      "sha256": "0881a2dfd094ed3071846310bddfb29c31e982cde3b2119b6c99a6a0960439bb"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p05_r1.mp4",
+      "bytes": 1124836,
+      "sha256": "2c1acaa6c9f2e277ccdb505854c9cb17876c4795f643e4bdb5f9dfa2462923c0"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p05_r2.mp4",
+      "bytes": 1080926,
+      "sha256": "9c78c68e82450ebcc1fc1f46eb4d37a0830f38acd0d101c5221a014efcb9ce46"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p05_r3.mp4",
+      "bytes": 1220249,
+      "sha256": "275cac20f603eac869a4134fa0e60362587f75a2d9133cad114d012bf1284f16"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p06_r1.mp4",
+      "bytes": 522522,
+      "sha256": "f76c58a98c01071e403d26864dcffe4d7f23e5c771674037a2688c429cd028be"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p06_r2.mp4",
+      "bytes": 406954,
+      "sha256": "4d9f761e5d28f10be85bd2e030e23c2322f804fe7d5506ce42ce1adef7b38a0c"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p06_r3.mp4",
+      "bytes": 336669,
+      "sha256": "b260b327d559cda40fc310773cd63a9f736651d2f908af1e2c3582079ddf5918"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p07_r1.mp4",
+      "bytes": 342744,
+      "sha256": "1d49a510a8451d9a49ec9ba4636cec18759f69a779abddae01c11ccbd3bd6eb0"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p07_r2.mp4",
+      "bytes": 253398,
+      "sha256": "311f4195ad22c3e4521a113ad91d67be8ef384e146fdca78543f1a5887c0fa30"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p07_r3.mp4",
+      "bytes": 339251,
+      "sha256": "6c4a3fecea1727c36b3fc1bf7d0be85bfda0f6e63639f2f684c803885fee767e"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p08_r1.mp4",
+      "bytes": 424586,
+      "sha256": "3463f2746bcf76bf1cf4f7457943bc09040c25b986d98d202635b4d6999c7970"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p08_r2.mp4",
+      "bytes": 358067,
+      "sha256": "1af7e2aae62601ec6aca5f880e95c0e3f0f0910f6ea8313d4d4e8aa5b2333289"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/carry_p08_r3.mp4",
+      "bytes": 393188,
+      "sha256": "c13417ae75aaa018b965062f6dbdd8f68751979d708914a4171dd17ad6824cb2"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p01_r1.mp4",
+      "bytes": 591537,
+      "sha256": "d80308599ea5036bce0c91358de36133dabe19672d6798df87a16ef86cf2a398"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p01_r2.mp4",
+      "bytes": 591843,
+      "sha256": "5247e69c7437ebcca3146a9b361e4468af47b5c967a2033d4ee5a35dfde2b2a2"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p01_r3.mp4",
+      "bytes": 921536,
+      "sha256": "facf02ce94b464c652680e561ed89721e4ab93b1437709d5f215f96a71c51211"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p02_r1.mp4",
+      "bytes": 527575,
+      "sha256": "1175c5ee97e91ab94419102c39a646258a39f99bbd896f2d426d7c503bf821de"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p02_r2.mp4",
+      "bytes": 436487,
+      "sha256": "aaaa316a4e160f910f0a591b6f6d82719a89406e9c38b8d587889598d5d41c9b"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p02_r3.mp4",
+      "bytes": 650416,
+      "sha256": "d2ad25f931ac68f02bad0f09295612262457bff49b1206c3cb4005b66124b1a4"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p03_r1.mp4",
+      "bytes": 594280,
+      "sha256": "c71765f5835cb79fff3c65ecd9d9ea1e521b90c7d857534ea2c94fd7e8a19216"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p03_r2.mp4",
+      "bytes": 464364,
+      "sha256": "62df863ad4e0397d92f7bc177d14bb832cd4ba41ff1ea94b03ecc05b19e23de3"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p03_r3.mp4",
+      "bytes": 520950,
+      "sha256": "0fd173bd587f352171fc5e071a7b0f8ae47f661b93efe4f21d74710408703204"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p04_r1.mp4",
+      "bytes": 554692,
+      "sha256": "1a8a1e362294570c7959a245d649319e54b7fb3b8ebd6b0cb0a5134f186276a8"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p04_r2.mp4",
+      "bytes": 512019,
+      "sha256": "5a5b12cabc76091f343c3bc6577709e5c324205dc8f723f45be065a306206861"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p04_r3.mp4",
+      "bytes": 1056076,
+      "sha256": "aa592b57c6271273e37105d45f457112cd621aa02578b5cef6ad0c2ba9293273"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p05_r1.mp4",
+      "bytes": 430663,
+      "sha256": "6f547e8c2a7a104321a317f5e3f5237ccc29684f1ab4ca05afde33e522883278"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p05_r2.mp4",
+      "bytes": 305928,
+      "sha256": "c8f513ac741d5a199d503cbdfbacef2f2afec1b293a8002cf91aa315e7c24cb4"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p05_r3.mp4",
+      "bytes": 379393,
+      "sha256": "3e33140e771ae7e71b717f9f31c76249e6783e83282865d06140e2d37d147e8e"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p06_r1.mp4",
+      "bytes": 411119,
+      "sha256": "816e7ac98fa9ecad610aeb2973d9ce8628d51f6e0d74ca37401d379e693e4d48"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p06_r2.mp4",
+      "bytes": 355729,
+      "sha256": "3037ddb297df61526d7f556c3ffc59f570100e84efc3f89d9fa1d78c8a605e72"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p06_r3.mp4",
+      "bytes": 711296,
+      "sha256": "12d834672c5ef371402561f93d4048c69474c4c6fd2fbe1cbe9a89bd8360ed96"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p07_r1.mp4",
+      "bytes": 309477,
+      "sha256": "c4a7e4e7540a83ca0b92f626fe990d20c854821ae8fbe6b8dee268b77593dc0e"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p07_r2.mp4",
+      "bytes": 307963,
+      "sha256": "74da412ff4447c5954b915bd22a306f9a3038de8891422bd87e246248bc2232b"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p07_r3.mp4",
+      "bytes": 362937,
+      "sha256": "b4d07fe6d17de7af005d47ad0ea111259ace178097daa65443930ea6479248f6"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p08_r1.mp4",
+      "bytes": 533679,
+      "sha256": "2a387cb60fbebef623555bdeb8295eab9470401e424d6a308a316017a775e66f"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p08_r2.mp4",
+      "bytes": 418536,
+      "sha256": "a93d8ed06394ea17e93835880b44dec250b6b98f6b8f9948110bf4caafb1ea92"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/grasp_p08_r3.mp4",
+      "bytes": 289418,
+      "sha256": "244118d8b2178a6da47d755f8779f6ab68c6839ae8e3c7f79967ee17a3684ebe"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_cabinet/unperturbed.mp4",
+      "bytes": 419953,
+      "sha256": "7babfb091c0bac2780d88e62034efb09b04e2cf76ae5a4acca0d3ba2764d590e"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p01_r1.mp4",
+      "bytes": 849393,
+      "sha256": "2b537dde89275ed7349647e66ada5647b46af0b0aa293ff5bc91fa89e548b864"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p01_r2.mp4",
+      "bytes": 610841,
+      "sha256": "d18273cd1335c6baffa0f76be6c32b8ec457e35c7a802e5fc977099bb5dd2c14"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p01_r3.mp4",
+      "bytes": 513574,
+      "sha256": "00d0830bd6efbdbdb4da94d31844dfedc92c8e37d8b52bb91ff58c93640d719a"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p02_r1.mp4",
+      "bytes": 532950,
+      "sha256": "c6b31c775307d41ba8ba0b76642c4911470e2a4505376339cc21eb2fe6558753"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p02_r2.mp4",
+      "bytes": 521923,
+      "sha256": "f58b9b07cfff78414d93a5cb24dd1e2df14bcfbf1d16b2a3f386de22dcd8bce8"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p02_r3.mp4",
+      "bytes": 546064,
+      "sha256": "6aa7dffd0c7b384cce1306a712e487856ff71b56a7ad7e6844edd694420ebb15"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p03_r1.mp4",
+      "bytes": 459391,
+      "sha256": "e1751f042938a7acc80f05e34df78fd3b95962fd5f4f9174faa3490f4f0c167f"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p03_r2.mp4",
+      "bytes": 512151,
+      "sha256": "6bb6b0845fc7ab200d690e5ffda507665e21b6e9e4b54382c851a33b3b7ad2aa"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p03_r3.mp4",
+      "bytes": 552900,
+      "sha256": "0cad27b357181bd98aa6673804fb6c4dac1cefafd6862deb91968a0d600f75db"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p04_r1.mp4",
+      "bytes": 561290,
+      "sha256": "2c6f25435d1009b1fb79a6b6952e8f7436d59f7db4a444e5ea8da674e5882403"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p04_r2.mp4",
+      "bytes": 627812,
+      "sha256": "57ce94f981f8ff4f75227fa53afa7cd809f2f57ca3f137cea520ee4b7932ee2d"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p04_r3.mp4",
+      "bytes": 557023,
+      "sha256": "dee55a467f5f92d549c4ac62bb4c01a3c336e9727d83750f07f9a196f7f7cfc4"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p05_r1.mp4",
+      "bytes": 963346,
+      "sha256": "c82794ee7d1c4a89df5db8733f65ce2acc12f804d09b4f72e183711908443176"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p05_r2.mp4",
+      "bytes": 858753,
+      "sha256": "5de64b8095686ba242fe1c3db9606db193be4673eed7370a725fd8992685d3dc"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p05_r3.mp4",
+      "bytes": 815559,
+      "sha256": "7c011c4d258446bec1d5a8c3d5241d88ef7595a62dfca4e6516096b159b87d56"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p06_r1.mp4",
+      "bytes": 341914,
+      "sha256": "5efb7bde884de39bfb80b9b2d2b45ba951d03666024dd68eb5dc88801e48e92c"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p06_r2.mp4",
+      "bytes": 414661,
+      "sha256": "cf2a7b259d77fef1d643b759abe6b50b49fbd0841316d81c607a2266d6862b49"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p06_r3.mp4",
+      "bytes": 502190,
+      "sha256": "390cd9b25ee5b177e9a7045c140fb5ad60c94facbeff79e9894c78b63b959b53"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p07_r1.mp4",
+      "bytes": 354399,
+      "sha256": "94f95a87b07ad7c5fb51caa571418c98a8f3e566c039d37565d03d24fced116f"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p07_r2.mp4",
+      "bytes": 381447,
+      "sha256": "3a53c177652212e85d74ade302b63cc58e12a3ffef49c88967f207c67ef5878d"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p07_r3.mp4",
+      "bytes": 376664,
+      "sha256": "cf8a5adf089d94fe77252da08a24214d66bc47f5e04a15494cdcd35366cd5a12"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p08_r1.mp4",
+      "bytes": 559226,
+      "sha256": "ccbb696b609caf5f48bf5dd7f2d4206cf03f50f229795a5c95f73c7f34a805bf"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p08_r2.mp4",
+      "bytes": 439167,
+      "sha256": "cbdea97f684e7bd3dc03b1f3462621811526f663d521cf74866b183582eb3c52"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/approach_p08_r3.mp4",
+      "bytes": 641937,
+      "sha256": "9a276f93c77ab57c5c0b8cf3f2086f0d8050d1d9969567505f15f5ef5a7bc8be"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p01_r1.mp4",
+      "bytes": 506321,
+      "sha256": "61ec40c230d427b347eaae4a21b2f63e99c942e6f17fe7b7519addc21b3b62b5"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p01_r2.mp4",
+      "bytes": 492193,
+      "sha256": "ada76522da38ca7c083454e9c7e6c1ff231d5c22410bef4b02a36f2ed466d9f6"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p01_r3.mp4",
+      "bytes": 512529,
+      "sha256": "2b10c9cb1536a2e678a004fe8b47ddfb016e4e1cf91df8e8abcf0f99261067d2"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p02_r1.mp4",
+      "bytes": 469709,
+      "sha256": "58186156e3fb09188692535d22b9cea4a330f314d1e78e324e75a519465c038e"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p02_r2.mp4",
+      "bytes": 473625,
+      "sha256": "d408c44256224ff285ed36d64867f6eebc613ecb86f090225a09eb650786ae39"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p02_r3.mp4",
+      "bytes": 487772,
+      "sha256": "590d147d55e1be03bbe80190ec9c6aff05c54a2caa9966ea12a5873682a76b94"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p03_r1.mp4",
+      "bytes": 648208,
+      "sha256": "aba33e43e2fa6ef0e243c728453948e91106a5475bf7b095d7dcd473bdca90c5"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p03_r2.mp4",
+      "bytes": 587670,
+      "sha256": "f70cd5e04473bf8f201833f01a553b6c00754322bc343fdc664e5980b322e4c1"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p03_r3.mp4",
+      "bytes": 479275,
+      "sha256": "c1ed01f329fda924692d1bb2c705f251c7aa2748ad1b3ce06eda5d323f7e8120"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p04_r1.mp4",
+      "bytes": 592679,
+      "sha256": "1af96e9d2b568f5ce7c66fc8ab6498fbf379e82a433fe5c0e008bd1acd8b7b3e"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p04_r2.mp4",
+      "bytes": 449798,
+      "sha256": "5c21d6faa4b93bbf6520b54d0c811f78278e35d68d56e079dcd944ba48848682"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p04_r3.mp4",
+      "bytes": 656783,
+      "sha256": "fd4c507517a2e7d6dd4962a2a4f618416f7a719e02373a175340351ba0c79dd6"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p05_r1.mp4",
+      "bytes": 751478,
+      "sha256": "31c1177ed6bd490a8bb81c6a587c7ca133f7827a0ba383a9b7b1e651b17d3d15"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p05_r2.mp4",
+      "bytes": 687351,
+      "sha256": "ab4ec1988ac1f23e22cc32884d92552fb7bca8edab0980d5140cb4813bd270de"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p05_r3.mp4",
+      "bytes": 466340,
+      "sha256": "d6a5798ec631f7c65a10bd9b2f36ae83b6216fd26bdee1eda820762bab5bc4bc"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p06_r1.mp4",
+      "bytes": 298326,
+      "sha256": "a8907e781c9946bfe85ff0e010af487fa2af23067311961c817f8e11f9a7e21f"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p06_r2.mp4",
+      "bytes": 354928,
+      "sha256": "82b51439b25ccff42b631c42196bde6422d1bda0276248baf9c8581e951cf696"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p06_r3.mp4",
+      "bytes": 395887,
+      "sha256": "b1b88cb0198e8530445cee8e87b37910d880c65bc7a8015f23fd33d723d83c78"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p07_r1.mp4",
+      "bytes": 513086,
+      "sha256": "b98d9107858f3efa416383aeaf12b14fca72a002843db99f69d3309d218631c6"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p07_r2.mp4",
+      "bytes": 615747,
+      "sha256": "17db8f1c1b5754fb704d888f7d4f4411b207b46af0b0229b7fb7a9d0fa9dff16"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p07_r3.mp4",
+      "bytes": 478267,
+      "sha256": "3c02bd57a958f59ec897c75da18f23380534477b911d565af3cf2b37ad29edd2"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p08_r1.mp4",
+      "bytes": 660136,
+      "sha256": "14fa0da8459a0f8fc874261b0ca81fa7eb3f1444b3778acca9dd971655c3afd1"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p08_r2.mp4",
+      "bytes": 498215,
+      "sha256": "28c0348ef06eafecba0d19dc6b129ef559c8096a324148e228688cfd3f5a7ebd"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/carry_p08_r3.mp4",
+      "bytes": 417307,
+      "sha256": "0be89a5dce33ec40b0720f674be7177cdf14edc2996033493fc1705bb5a16ef6"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p01_r1.mp4",
+      "bytes": 696034,
+      "sha256": "9fcb351d0e61f953f9086a75d72d3dad59d3576a623dfad3cb150787612345af"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p01_r2.mp4",
+      "bytes": 582259,
+      "sha256": "edea7e63ee8711a5a0419de357dc8a7c1916a1a62cad71536c9d7e97eca567a2"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p01_r3.mp4",
+      "bytes": 425681,
+      "sha256": "5378c89a1b267d2611b90e714ac081a50c34831f64912d590773ddb36e78c212"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p02_r1.mp4",
+      "bytes": 491721,
+      "sha256": "2cf61458491aefcba224dd79f9339167fdae3ea0ad574ed81d9617f7fea75646"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p02_r2.mp4",
+      "bytes": 385630,
+      "sha256": "8898cf399fa799def32de5130f445000ccf93d3eeb70b705315c8bbac3645386"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p02_r3.mp4",
+      "bytes": 440232,
+      "sha256": "3c08c4df322a6fa1310992f3244ae5eb3ea7aaa5a620b299db8070da9ab1f3ee"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p03_r1.mp4",
+      "bytes": 438851,
+      "sha256": "1c43393a22035f3e52ef4e198026ec26f648872bc86794b3242e785550c4deb2"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p03_r2.mp4",
+      "bytes": 650668,
+      "sha256": "24d5e4bbcf466431c37830cb719c293755efb0acf5a42830a150cdf4dcd4e2d0"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p03_r3.mp4",
+      "bytes": 484039,
+      "sha256": "ab5f4be58cad54e5054fd6b11fba5086cd6049778d77245b25b5a322be789a70"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p04_r1.mp4",
+      "bytes": 494812,
+      "sha256": "55c16eef0051951b127e24ba2aad9651933dbf716efeee3732b595444753198f"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p04_r2.mp4",
+      "bytes": 559561,
+      "sha256": "4a71d5d7f80822cd56e96aa445a117917b4fdcb4cd53e6e4813b7c0bd03c705a"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p04_r3.mp4",
+      "bytes": 481479,
+      "sha256": "4b494653006562e0103de580e052933fda68919aa5e710075922d34daf0def0d"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p05_r1.mp4",
+      "bytes": 350241,
+      "sha256": "2f49ecd8076c1500430fe7d578afcc5eb0b9691de2bbfe254877b2bb92d49139"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p05_r2.mp4",
+      "bytes": 463296,
+      "sha256": "9d8f53d3bbcacf3393e841b1b46115a955dc23d5767ce91bd9e70adf3bb0b857"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p05_r3.mp4",
+      "bytes": 390010,
+      "sha256": "0db45939f8c067132d11ccd0a2feddd3064e8f83a5e4c793c6ee6075b5210e64"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p06_r1.mp4",
+      "bytes": 304652,
+      "sha256": "878da4551feb1f2da516e6874c4a2db4928c9f3a78b0c8520addd9278ac547f3"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p06_r2.mp4",
+      "bytes": 468246,
+      "sha256": "322a3221ff13fb4c532bcd8414075381af5286fb41f7f3b334e17b27d32ace7c"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p06_r3.mp4",
+      "bytes": 319277,
+      "sha256": "0374469f99be5ee27f4210861d22a6f225d729a23a532f14046ee44dc0690681"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p07_r1.mp4",
+      "bytes": 397710,
+      "sha256": "34541971aa1cbc5d48f696b4a4a6d53c8f13e647910b4a8366eb016462e63b40"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p07_r2.mp4",
+      "bytes": 399425,
+      "sha256": "91e6efd779308f5c4713422ef8e2b61989fc1c53bf40770b5933d5f6b9a7ecd8"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p07_r3.mp4",
+      "bytes": 254959,
+      "sha256": "91ed68b706ac1a799f119449e7d5c6e7f68b3ce2df42ffdfc692455bfa940e81"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p08_r1.mp4",
+      "bytes": 327080,
+      "sha256": "b009ed112ee3464d8f5fe364aaa61b851be1a565c82135669d5caec27e348b1d"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p08_r2.mp4",
+      "bytes": 367242,
+      "sha256": "8b0d8279d16b20781479f44c11845729c5d9c010bfc4ccfdb83d1b068a274b76"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/grasp_p08_r3.mp4",
+      "bytes": 1051421,
+      "sha256": "6308a6974bdd6f17321e3e7470cf8ad99e48cd4b9c296dcf83a4789675832b34"
+    },
+    {
+      "path": "realrobot/videos/bowl_on_plate/unperturbed.mp4",
+      "bytes": 452069,
+      "sha256": "957f4218d4c5ae1913281743af9c8ff1a7dcfe4b2e80dcd2ca8e778943227f6e"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p01_r1.mp4",
+      "bytes": 528235,
+      "sha256": "3f3c6b6ea1d1f687846f6525eae6df59df40ec6d161b0bd4db5e9b3f353cef2e"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p01_r2.mp4",
+      "bytes": 700449,
+      "sha256": "8b3c00c8aa6c7efd6672b57b33f7ecfa845daab66de29250423f2d54f893211c"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p01_r3.mp4",
+      "bytes": 616389,
+      "sha256": "314ee1f5daa0f6d35cf5ad034f57e4baefbf75f411e592bc00d04f63b5674c68"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p02_r1.mp4",
+      "bytes": 449921,
+      "sha256": "22f6ddca710b246fa474ff24e31aa86c0301c5897a80f7651d28dd41018d67c3"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p02_r2.mp4",
+      "bytes": 501286,
+      "sha256": "42964dd4043bf19b6bd4d5c5c5f08d4903664e451373868e34ee290de0dc1e80"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p02_r3.mp4",
+      "bytes": 597732,
+      "sha256": "a16e43016c43aa44df1260671f8f29f2bb355151db55e8fb9f1b6d97141fe9bd"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p03_r1.mp4",
+      "bytes": 613402,
+      "sha256": "8027ecd9cca63f957f212a879c0fef51b1c0ff7f91d31ff58edcf28f9e03f72c"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p03_r2.mp4",
+      "bytes": 6615870,
+      "sha256": "fcb7e2335f9d284ee47fd850b18050c4d2a6cbd50f4f488ae3a83ff98651f031"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p03_r3.mp4",
+      "bytes": 4634436,
+      "sha256": "b9329c7420e3fadd43dd25e77e728b68118466c087bc80415f6306257d01acf1"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p04_r1.mp4",
+      "bytes": 4190385,
+      "sha256": "9645ff06dab0be9f581ef20adb6eb45d2db894389a71118be874116e235635d4"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p04_r2.mp4",
+      "bytes": 5238966,
+      "sha256": "89ec8d8d21e590b93d5ad5d5adfdd6af1cea38fd591446bd987e0d77e90d60b1"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p04_r3.mp4",
+      "bytes": 4377204,
+      "sha256": "88a3ae42cbccbb4b4770ac1aa267512c924ea92da8a32e8abcb46a7266adddce"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p05_r1.mp4",
+      "bytes": 2389083,
+      "sha256": "e79b148f925aa6011108d0fbec31f14d27e9dea13ef67724131591ab0e55bab8"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p05_r2.mp4",
+      "bytes": 3793275,
+      "sha256": "bf2a0ce5c25f71fac7b93ce8fe6feeff604f1fe804606804c242d47b59cc4e16"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p05_r3.mp4",
+      "bytes": 2151042,
+      "sha256": "d89458fa9ea92b5f692e0a899474e78a4368a6a0950b893c08e4ecbd9d53e7f2"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p06_r1.mp4",
+      "bytes": 1299558,
+      "sha256": "aeaa47911cee0edf8cb56434b1254e8b23302d124d64b617c274b70ad8ef9990"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p06_r2.mp4",
+      "bytes": 3428567,
+      "sha256": "2a77c3e86ebbc56a262d6b815dd7e44251b86a9a76b4ea261b16f983035c326e"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p06_r3.mp4",
+      "bytes": 1449527,
+      "sha256": "3826c6c479eac7e48567440b09823d074a0b30d208c2ce136d3a245f047df2a4"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p07_r1.mp4",
+      "bytes": 2696473,
+      "sha256": "8452f29adb217a6e7dd129091f3b29779385472c54080955c32f849e8b49df40"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p07_r2.mp4",
+      "bytes": 910393,
+      "sha256": "ba23be2ae72a2b45dc98293a53ddccf622ba7d97acc47ee3dd3962fba67ca23d"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p07_r3.mp4",
+      "bytes": 373502,
+      "sha256": "fb54ba980e8eb64d223b6043a6c80d62719f19cbea0375a42ac31d6befe76c33"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p08_r1.mp4",
+      "bytes": 881344,
+      "sha256": "8941c8faf96b67413ae39a23ee14411fe1c23f80cc6af7e9eed767448dd77f34"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p08_r2.mp4",
+      "bytes": 427546,
+      "sha256": "51cf6f6553194a6ab78572fd7cee19578f146e9417b74f721374293fb0996eb0"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/approach_p08_r3.mp4",
+      "bytes": 546916,
+      "sha256": "0cfd0ea9d9397d2ca9eb9444f5f588dd672e144f883ed3adad7b18ca57582b22"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p01_r1.mp4",
+      "bytes": 459042,
+      "sha256": "abd9f851a57df0807420d84d86a385ab3a2b803aa273ae1389eea7e5aeb92760"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p01_r2.mp4",
+      "bytes": 603439,
+      "sha256": "1474348efb653a4a656ce0687e21e7e5373b50f7508844af749e451b00ea4fb0"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p01_r3.mp4",
+      "bytes": 472442,
+      "sha256": "a66f7b4a31245efa11ee8864f1332919db0dc520bb75a79a7de0a27be81eea7f"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p02_r1.mp4",
+      "bytes": 588830,
+      "sha256": "1bd46153510cdf73b09c73a40366a0d92c84f7323e54f83db62900900c7dd7ec"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p02_r2.mp4",
+      "bytes": 561914,
+      "sha256": "f06b6913be41d121c376c5d3cb43b92b28420a693d103f9120920729fa1f7060"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p02_r3.mp4",
+      "bytes": 524870,
+      "sha256": "a0a5b09ff3a56a9df6391a93acc60b4529675b29e8a15f4c6df3b9bdfaa9a2a8"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p03_r1.mp4",
+      "bytes": 444085,
+      "sha256": "a033d7ec0f6cc3d2991b7b768029c133cb4e9d7c2f50b99bc23e9ffe417096d6"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p03_r2.mp4",
+      "bytes": 421731,
+      "sha256": "88fac7136be4f7e560ef59c2e959879943ecdaaecc2cae56b8a7d1e34d00454f"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p03_r3.mp4",
+      "bytes": 407578,
+      "sha256": "cec041631a3c76b76e1b147446dca69846e3131b01e9a792ddc27ad5cf4830c1"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p04_r1.mp4",
+      "bytes": 429577,
+      "sha256": "1aec8520f5bfc580292f036c624d146de93a9ae15c7d08fc896bceb6fbc2643e"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p04_r2.mp4",
+      "bytes": 481895,
+      "sha256": "292295171a687431c8b82385a81e655b8c45a5bbb234b55ee24979c34bc4d4f0"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p04_r3.mp4",
+      "bytes": 522704,
+      "sha256": "e52cda7ce9ffccf540a28f5a23652e68fd74bf1f9ed81e3966248f0b5642cfc0"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p05_r1.mp4",
+      "bytes": 441329,
+      "sha256": "df4df601e01e85eb4b1d65d0f54b905d4d00da6a2387459e5fda17edb29e73d4"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p05_r2.mp4",
+      "bytes": 316982,
+      "sha256": "1ab8b7c937553e55d718b78cda5f5fa29d6841e2b19213a3f4d0e0f7ecf7fcde"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p05_r3.mp4",
+      "bytes": 397159,
+      "sha256": "228411bbd73d6da2c03384ea95caaecfa626de120b4d8ec3096fc6883710cffa"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p06_r1.mp4",
+      "bytes": 424817,
+      "sha256": "658c47e41600ebc34cc2fcbfccd9328f480b57e9de3eb11e848e05ce5b9827a4"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p06_r2.mp4",
+      "bytes": 343261,
+      "sha256": "e9970873218fa5daed477b75b97cc51b668feb45a006cffd3b7102bc9f101331"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p06_r3.mp4",
+      "bytes": 387485,
+      "sha256": "c417c57299830253b9f6254460aca3e9dcc8789da4f857688f87a9ac86a1dad7"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p07_r1.mp4",
+      "bytes": 395098,
+      "sha256": "f055d91419044afeb8f8c1b2e8a75568751d4c4774bb8fb88e0f7b0d1e5f52c1"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p07_r2.mp4",
+      "bytes": 454073,
+      "sha256": "e049753a106680fd55eda35e9f3bbca2cafa73546d8e09d45306b462804babc4"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p07_r3.mp4",
+      "bytes": 883541,
+      "sha256": "3b9613c0e52aae9e126f99278dfe995c876779c6eed4c98cd4d7c3558fe2424e"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p08_r1.mp4",
+      "bytes": 704478,
+      "sha256": "3618b8333e9515d2a260e2e2228c09ad6a00773309dd8c21b76527114ab2491e"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p08_r2.mp4",
+      "bytes": 485788,
+      "sha256": "3134947fab3154e5a3354bc766c2472695727563076246490608e53cdfc1c03d"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/carry_p08_r3.mp4",
+      "bytes": 764078,
+      "sha256": "1057e163f70c12f83f9adaf95f2e80ee76b36272e8d29f34ade24ab166237139"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p01_r1.mp4",
+      "bytes": 535328,
+      "sha256": "7b092f5f3fa540257fbf43335910e9803563f79ac4b1919543ac0aa46475b88a"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p01_r2.mp4",
+      "bytes": 563579,
+      "sha256": "e91ae0409813791a6967cb6fd3e09afd8f0452eda64344ffd28f97c13edc75d3"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p01_r3.mp4",
+      "bytes": 421869,
+      "sha256": "9212b1fc8abdf1a6d9535043fe96a679d5eb55f6bc629992a2d8a13a0f8bdebc"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p02_r1.mp4",
+      "bytes": 540020,
+      "sha256": "f973ad51a85c0adfa2e607100a91d412073cfc8e81156d7fd02556a7591df678"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p02_r2.mp4",
+      "bytes": 510933,
+      "sha256": "34e25874fa3093ada0f594e106451b9309c5916b03444fe6043fc82bc01bbe9c"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p02_r3.mp4",
+      "bytes": 827484,
+      "sha256": "dfbf9d8b955e1d5ee06e02388733a50cdf511ed11ca38cbae280ba5de7de17e7"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p03_r1.mp4",
+      "bytes": 501718,
+      "sha256": "dee8b5cb19d3fdeab42a3215e274414d5f24924b68dd72da955a3fdb79a4b271"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p03_r2.mp4",
+      "bytes": 519550,
+      "sha256": "566a1ac5bfaddf2bda9cfc5cff04e905cd842a656ba659481db7da73f8f2a71d"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p03_r3.mp4",
+      "bytes": 532961,
+      "sha256": "4f8669ed2ab56f47d04d69ec9706e2b46fa8aac1b53bf643838e044df3bb16d1"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p04_r1.mp4",
+      "bytes": 511856,
+      "sha256": "14e52f85bc15afae84d3bc462afd56f90d1e5beb5b5855c5b0e0fc792292b610"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p04_r2.mp4",
+      "bytes": 496819,
+      "sha256": "b01b2b57313006e39591839c2c502496d84da670c7d958d4f89d7aa0895e2a0a"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p04_r3.mp4",
+      "bytes": 456405,
+      "sha256": "0f5e65d715fbab6c0a70e5a2bdedc4830e0566fa70ce44f04d9053cbcab2eaf2"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p05_r1.mp4",
+      "bytes": 469322,
+      "sha256": "c8e11130455da89e6e875193777410a11ea78fb4faf44dd7a41a05ac25e435d9"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p05_r2.mp4",
+      "bytes": 385333,
+      "sha256": "9c4458f825d163d2574fefef5a478dab0d4ea7f6654d98b004957d36039d10b9"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p05_r3.mp4",
+      "bytes": 298773,
+      "sha256": "7b4657117e9c9a5106fc6c80e186698cf8bf71b07720b18636e46554d5dfdc87"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p06_r1.mp4",
+      "bytes": 328166,
+      "sha256": "74df1980fcaa9a2c0d008b4ca813d44ae17ccbc3325daf115a8a5b63e5851296"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p06_r2.mp4",
+      "bytes": 372668,
+      "sha256": "0aa3d4762a6ff0d7d7e824cd63324c7f0c29de84235012b8f520aafeeec655a4"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p06_r3.mp4",
+      "bytes": 293125,
+      "sha256": "4a34e986b231a2b5ac132a0d97ad335fd997787b1169d35c21d07c77a3e09b32"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p07_r1.mp4",
+      "bytes": 311674,
+      "sha256": "3aafbd0695321e595b1283d44667f78a0dea358866bb713754524970b8f35ef7"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p07_r2.mp4",
+      "bytes": 255687,
+      "sha256": "fb3bf1124361c6e72daab15c35477e7c94ba90d9c87085545d934cf2d47f9a8a"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p07_r3.mp4",
+      "bytes": 341137,
+      "sha256": "b433b340414241cdb0d43e27fb7eb9699e5d3aaa510b26f91fd7afb6772dcc57"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p08_r1.mp4",
+      "bytes": 389214,
+      "sha256": "471a8600d1b0af964042e77e673e15cc476e6aa413e8ee42a90b42c3f0293db9"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p08_r2.mp4",
+      "bytes": 336707,
+      "sha256": "f0ef470d5a2637ee38ed5b95c802f25ec4632132bbb73755027f4626de9fb7b7"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/grasp_p08_r3.mp4",
+      "bytes": 331047,
+      "sha256": "9e0a83fd8d16248c558ac0e92bcb1a3f602e4dec9e201d085ff1c904c8f378bf"
+    },
+    {
+      "path": "realrobot/videos/cup_on_tray/unperturbed.mp4",
+      "bytes": 512129,
+      "sha256": "99c978b4c255cc6d8edda9521ea42c464459c0c064aa20a7defccff673527d76"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p01_r1.mp4",
+      "bytes": 467105,
+      "sha256": "9bb81d2e51a0362ae5f84e27b8b8ae98d958e1b716dcaf92c2a99fe7c7dd8c37"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p01_r2.mp4",
+      "bytes": 1181785,
+      "sha256": "4a5a0407ee769b00bc075b921418364e25a30b05219c34e0e7f4df9bad43ae25"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p01_r3.mp4",
+      "bytes": 1188719,
+      "sha256": "7d5abfa69f4792ee712e1a4c00bd41276bb7558375b4f1228a077f3afd92cfb2"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p02_r1.mp4",
+      "bytes": 802740,
+      "sha256": "73ee4d0912870cdc2402f94cc6e0f9155fb4887134dbb9734a8f2103f4e3c731"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p02_r2.mp4",
+      "bytes": 746633,
+      "sha256": "247bbf9d3f0030581cd84f432949efd18d83e5f111ce32f43c50f0d32acd7490"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p02_r3.mp4",
+      "bytes": 540653,
+      "sha256": "272ff1fc2e6600cd3713749028feac279c9e338b98e9b4654ac4cce910555db1"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p03_r1.mp4",
+      "bytes": 552841,
+      "sha256": "15a1d82a6b2a86c92076cee3b9127ca15b533f5e0f567f2506615371b1a8bf32"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p03_r2.mp4",
+      "bytes": 582917,
+      "sha256": "473f847db09ec9253f4d170f2a0e633607508770a5e3c7a172a3c1c8d20152ed"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p03_r3.mp4",
+      "bytes": 492326,
+      "sha256": "83ba43570eae13355a475ce19c3526651f1251cbfd8f9af26e522e2f4d9abbe0"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p04_r1.mp4",
+      "bytes": 1564710,
+      "sha256": "df8776592c9d9fcdf49003ad007ba62bca455e28c170b6279b60d7d85aa4ff6a"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p04_r2.mp4",
+      "bytes": 846377,
+      "sha256": "86a02aa86e02c0af965bfb7d242e48f3b6390890593a610a03566e48ea11957e"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p04_r3.mp4",
+      "bytes": 1287061,
+      "sha256": "ee966eedb548965852d38dfdbc7785f26746777b1520075cedc910d8c90427b9"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p05_r1.mp4",
+      "bytes": 685259,
+      "sha256": "fd0dc4829a4d9850cc630075c2909abfd6c6ed7f4bdd4571f3f97c65c9a2cc83"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p05_r2.mp4",
+      "bytes": 948455,
+      "sha256": "f5217d663fa74bfc2230cc701eebe04fe9a55ac5e571fc5ea5ac031905205203"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p05_r3.mp4",
+      "bytes": 1100410,
+      "sha256": "88463041c6117a0a794e1bea3ae8aecf20cfd85764d6a3dcba06af0b1916a8e5"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p06_r1.mp4",
+      "bytes": 328248,
+      "sha256": "599e3d5d05d2a9ea4a305f0a4f6755abe94b9ad2e552ee96626b95b75cf874c5"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p06_r2.mp4",
+      "bytes": 346718,
+      "sha256": "bdfd683c4157a7067866238288991a820d36e97c10b90d22939dd74b7951fb0e"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p06_r3.mp4",
+      "bytes": 972364,
+      "sha256": "8124c7e2323c04d4da9c2569964559fd342b700baa4f46fb1e8ea70b336119e3"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p07_r1.mp4",
+      "bytes": 456533,
+      "sha256": "fbffefcd2601a83f56a8ee1876c64e5fb7156c6dfff3dc63f1e84d0bb25ef26c"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p07_r2.mp4",
+      "bytes": 685376,
+      "sha256": "879515df63f78de8deb9d0f50659abbc8184a8cd9d4a0080b9335c637d9df3a2"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p07_r3.mp4",
+      "bytes": 329939,
+      "sha256": "721635a3c1406f5fc86e25990398dfea71c649275c33d4086c52870501cf20bb"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p08_r1.mp4",
+      "bytes": 521724,
+      "sha256": "b3982ba71b2ad150e7ece35a6e4b3fe995927d02842d8a3a5e029f10bb0909e9"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p08_r2.mp4",
+      "bytes": 1270174,
+      "sha256": "122f413b110c1ab0b585045cb2deacaee4a69f253dcf88afb889bd94d9861c1c"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/approach_p08_r3.mp4",
+      "bytes": 366520,
+      "sha256": "8b99523fa09797e8e88e3ab9f577a077f07b28c36c77a11aa3a4022dc4bcde1f"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p01_r1.mp4",
+      "bytes": 590077,
+      "sha256": "2807b796660734f4aaffd92cd2b5945c5157b4065683d12bdfd9c6c8dae3d9f0"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p01_r2.mp4",
+      "bytes": 504591,
+      "sha256": "1667b45d650c5bcea40ce92886b4763e465332c2d263fe7124e5f3891930f83f"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p01_r3.mp4",
+      "bytes": 499685,
+      "sha256": "ded91b07ca66001ea0377e5d90f0bc851456fcd5d8a016e7531b03e5e2bb7b38"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p02_r1.mp4",
+      "bytes": 668571,
+      "sha256": "80526a9a55e4be77dfc9621b97fe11ba8d1bd8174b3ab019c20436691272ec38"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p02_r2.mp4",
+      "bytes": 617018,
+      "sha256": "fd22d0494fc84042bd51d7597ba766ad1cc01773b62949a72f4cb92c52dabb98"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p02_r3.mp4",
+      "bytes": 635450,
+      "sha256": "392ee0794d755de6580d8956ccbd05996081a39ebd6a37c4ebe2c724ce424a17"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p03_r1.mp4",
+      "bytes": 465898,
+      "sha256": "ad68b1967b739bdf2727bd2ed529707981981dc15b21df4090c62674a43e283a"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p03_r2.mp4",
+      "bytes": 498767,
+      "sha256": "3ac9e40007a4a6c563d34bcf5002a09590a9a5eb29fd169d2943f6e58049284d"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p03_r3.mp4",
+      "bytes": 499207,
+      "sha256": "33dd27d94b4245540fe9f259574291af6276da28a594a7d1dec2a83339068504"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p04_r1.mp4",
+      "bytes": 521998,
+      "sha256": "baabaf1466df174a2e4328792a6f39a4a289e360fc4ec69ca3bf7a8d14d58dde"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p04_r2.mp4",
+      "bytes": 484038,
+      "sha256": "54b2ac63ce3ea110339277c8a61c4ebab61d2b2f37a776c47f20f772612dba35"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p04_r3.mp4",
+      "bytes": 534812,
+      "sha256": "885b6ccaba9983531a99f064728ef878626451785815c45184705fe420759b91"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p05_r1.mp4",
+      "bytes": 222511,
+      "sha256": "23ecb89a64ef4ea0c9be9070cdab23580fb215574d9e6d9c869a791e7083e9ad"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p05_r2.mp4",
+      "bytes": 961315,
+      "sha256": "718b323d317944deeefad11ded80c266377ee1ae3102fccd59635817eb1dac5d"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p05_r3.mp4",
+      "bytes": 830432,
+      "sha256": "1e8e7f8114a2c934952a73482eaaa7d753b5efc8630c0e8ecc5c5814402480ae"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p06_r1.mp4",
+      "bytes": 476938,
+      "sha256": "167e3869cd00de919b04003ec3c097b63545757fdad1fda5bf87c3d994bfb628"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p06_r2.mp4",
+      "bytes": 432982,
+      "sha256": "1e91b3898fecd535985e98b6ece47ee615aba499c10fea34b304173e884554c5"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p06_r3.mp4",
+      "bytes": 365144,
+      "sha256": "7fbfad0605750a4dbd6171fc67345d03723b9657c897e1e46315eec766e2cfbc"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p07_r1.mp4",
+      "bytes": 332597,
+      "sha256": "1c21c2a3bb16449e655349d20acb4732a9fa83ece0888cbcc03f3577003a402e"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p07_r2.mp4",
+      "bytes": 451643,
+      "sha256": "270b0ae13615c889acdf40094b4e06301ffce5dd1ff2bc10e7ce53b4eff0d717"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p07_r3.mp4",
+      "bytes": 435483,
+      "sha256": "5ba8c58b09adae91bd105ca2ab0c96db43eeb71d0fb76e74de87bd71de921a61"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p08_r1.mp4",
+      "bytes": 301197,
+      "sha256": "223de131b5e2c70e3d2d15d40561d443e3da0eef316b84970dc2181adc3e6555"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p08_r2.mp4",
+      "bytes": 362799,
+      "sha256": "b7fef6b3589a495a48c197b769388962323615186fbf3d30e8bc97b672fa17fc"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/carry_p08_r3.mp4",
+      "bytes": 359577,
+      "sha256": "fb6449cd12cd62adfcc75a2d21caca4b9cf1444e2299ba9bd3f29faea470ed25"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p01_r1.mp4",
+      "bytes": 470568,
+      "sha256": "abb3021ace67c262490b4f9ad6bd24a34282fb9e06b7ee8cbc4ca8765c097fdd"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p01_r2.mp4",
+      "bytes": 501004,
+      "sha256": "7cdc2889623f2cf2c3794dbde71cbe10b6d966f61af4d5cf4394cee99881b836"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p01_r3.mp4",
+      "bytes": 521685,
+      "sha256": "e71404b3a1e821e4b218dfe1b8b09e02977bc96f2aa4c918922f2fc84ae15b2a"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p02_r1.mp4",
+      "bytes": 496062,
+      "sha256": "f9aaf6d78fee006b59ed5aeb188be1111af517f224c6e57bf4c21c10eb1cfce6"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p02_r2.mp4",
+      "bytes": 533434,
+      "sha256": "29e8113fc12463be17942117a5746e3188affab76e60820b1cd2570443a3551a"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p02_r3.mp4",
+      "bytes": 545965,
+      "sha256": "40dac589a46537db5d7b140355b2f6ef6662924fb5ce2cf926609c054aa5a1d7"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p03_r1.mp4",
+      "bytes": 440489,
+      "sha256": "c440f2b88ea5e4e67b47e6417cff9071855ae786cfd483803ba9c56bfe68297b"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p03_r2.mp4",
+      "bytes": 584476,
+      "sha256": "95c72f9a89650b97112a12124541dfd0397f0e07f86414bc80a73842e98ebdc3"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p03_r3.mp4",
+      "bytes": 503863,
+      "sha256": "7ff757e736fb79f2d0d4a0365b840418d35aa34acae1fb7829acc327734dbad5"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p04_r1.mp4",
+      "bytes": 485984,
+      "sha256": "92e64f923843e6944dd1d759a930222f255fd2c6e6ddab6e617a4bac36b5d37c"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p04_r2.mp4",
+      "bytes": 542016,
+      "sha256": "7adba0eb6de0b11c3e1a855a676a798f916e85c99db2b5b0da1634d21c242fce"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p04_r3.mp4",
+      "bytes": 695462,
+      "sha256": "10ad94d16a78c07488a172c6582d710ef91cb256bedadeb7de6a1ecb9d601d4b"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p05_r1.mp4",
+      "bytes": 431470,
+      "sha256": "3f8874ab615eb3a19e42314bd3afe5f1b6e59a974eacc8f287cc1c841287fd65"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p05_r2.mp4",
+      "bytes": 485110,
+      "sha256": "ec16b8d0f4bee0d48193f66d27b0a7161d1b79838cdff30de4823f687063cee3"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p05_r3.mp4",
+      "bytes": 419283,
+      "sha256": "4ae0ceab15d74c04f1f042ec0b7460606b2561aa0e72d15f32a9f93256e8f0ce"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p06_r1.mp4",
+      "bytes": 416061,
+      "sha256": "f3795dd5a4abca58bf711b1103cd6d82c33841beda5440d236f7091d654ab6ff"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p06_r2.mp4",
+      "bytes": 332395,
+      "sha256": "f5a3ea494df651e96193f4f55657316bd27288d41e760c731e3df82bb7f337c7"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p06_r3.mp4",
+      "bytes": 362485,
+      "sha256": "5018ef5a16552768e96e309124db51fa17875d2b28391682b2e7105a0a887402"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p07_r1.mp4",
+      "bytes": 507934,
+      "sha256": "3287112675422ccc0353ef3979fe5a3b9f02e81d0451f45d88f4ffd7d5c10ad9"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p07_r2.mp4",
+      "bytes": 391838,
+      "sha256": "65bc5a7716cefbeda7a5a34ad74bddff36a29f08b196044c4acc29206869f0c4"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p07_r3.mp4",
+      "bytes": 424337,
+      "sha256": "8c78b16834472e5b7b0c5804490f829b11572c3508e4207bb630fac56ac731b8"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p08_r1.mp4",
+      "bytes": 293681,
+      "sha256": "d91f21571e7d4d20e8c2d14f1753b06b135d249e9bf68a8a13bc819f11cb6b78"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p08_r2.mp4",
+      "bytes": 578502,
+      "sha256": "f3f184255a96c4bb45ceed047a4557f40282375888d1a3b16a441641d3b72c45"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/grasp_p08_r3.mp4",
+      "bytes": 404503,
+      "sha256": "dd6341e12a14650eeaaf86c58de39baf93489ccce41ca6b74c86abc363dc7584"
+    },
+    {
+      "path": "realrobot/videos/tape_in_basket/unperturbed.mp4",
+      "bytes": 390285,
+      "sha256": "edf48901c9cec666f892c399444ac0a72de92bf5a23a29349af3942fd983439d"
+    },
+    {
+      "path": "why/README.md",
+      "bytes": 8587,
+      "sha256": "77fba3e5a8c5834c90c0013cfdc26fe9b6ddf24bc6a6312ee9e3cc7326ea275f"
+    },
+    {
+      "path": "why/held_queries.csv.gz",
+      "bytes": 856132,
+      "sha256": "961b93b8c4c5b69c3e38bcbe87da7a2f3dca77337cbedfdcb8f08242d98b2d8f"
+    },
+    {
+      "path": "why/held_starts.csv",
+      "bytes": 408265,
+      "sha256": "4f1b5fdd8ce1f53c794dbe8d75bde0738e93c90661996239758a2fb04a4018b5"
+    },
+    {
+      "path": "why/loop_branches.csv.gz",
+      "bytes": 734891,
+      "sha256": "06aca9391802d489ba29b11de0c70cddfdf42f60b2d7a185f49816c2c7a6642c"
+    },
+    {
+      "path": "why/loop_queries.csv",
+      "bytes": 31636,
+      "sha256": "7d73c716338da39667131e1de7e537505bbb3aa38bd09be3a3ea1d37a37a9621"
+    },
+    {
+      "path": "why/probe_queries.csv.gz",
+      "bytes": 1119524,
+      "sha256": "aae51996d5f1098781507a4ebb9007c34f7b3e3a7bdb7113dbf33963dd714723"
+    }
+  ],
+  "total_bytes": 205064372
+}

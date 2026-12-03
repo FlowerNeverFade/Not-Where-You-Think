@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper."
+title: "Not Where You Think: Which Steps Matter to Robot Policies"
+type: software
+license: MIT
+repository-code: "https://github.com/FlowerNeverFade/Not-Where-You-Think"
+url: "https://not-where-you-think.github.io/"
+authors:
+  - family-names: Yang
+    given-names: Haoyun
+  - family-names: Huang
+    given-names: Ziheng
+  - family-names: Zhou
+    given-names: Ruixi
+  - family-names: Wu
+    given-names: Junhao
+  - family-names: Zhou
+    given-names: Xueyang
+  - family-names: Ding
+    given-names: Yi
+  - family-names: Chen
+    given-names: Yongchao
+    email: chenyongchao@mail.tsinghua.edu.cn
+preferred-citation:
+  type: article
+  title: "Not Where You Think: Which Steps Matter to Robot Policies"
+  authors:
+    - family-names: Yang
+      given-names: Haoyun
+    - family-names: Huang
+      given-names: Ziheng
+    - family-names: Zhou
+      given-names: Ruixi
+    - family-names: Wu
+      given-names: Junhao
+    - family-names: Zhou
+      given-names: Xueyang
+    - family-names: Ding
+      given-names: Yi
+    - family-names: Chen
+      given-names: Yongchao
+  journal: "arXiv preprint arXiv:2612.03212"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.03212"

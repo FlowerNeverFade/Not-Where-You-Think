@@ -1,0 +1,29 @@
+{
+  "frames": {
+    "pushed": {
+      "56": "fig2_frame_pushed_s056.png",
+      "64": "fig2_frame_pushed_s064.png",
+      "80": "fig2_frame_pushed_s080.png"
+    },
+    "unpushed": {
+      "48": "fig2_frame_unpushed_s048.png",
+      "56": "fig2_frame_unpushed_s056.png",
+      "64": "fig2_frame_unpushed_s064.png",
+      "80": "fig2_frame_unpushed_s080.png"
+    }
+  },
+  "plate_px": {
+    "pushed": {
+      "x0": 63,
+      "x1": 215
+    },
+    "step": 56,
+    "unpushed": {
+      "x0": 34,
+      "x1": 181,
+      "y0": 59,
+      "y1": 130
+    }
+  },
+  "pushed_branch": "P4_+y_1.00"
+}

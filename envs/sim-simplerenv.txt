@@ -1,0 +1,40 @@
+# Simulator environment for SimplerEnv (Python 3.10): every package of the environment of the paper's runs, except
+# SimplerEnv and ManiSkill2_real2sim, which scripts/setup_simplerenv.sh installs from their checkouts.
+# Two packages provide cv2.  The script installs opencv-python-headless first and the rest after it, so that cv2 is
+# the one of opencv-python, as in the paper's runs.
+# Installed with: uv pip install --no-deps -r envs/sim-simplerenv.txt
+beautifulsoup4==4.15.0
+certifi==2026.10.23
+charset-normalizer==3.5.2
+cloudpickle==3.1.2
+farama-notifications==0.0.6
+filelock==4.1.0
+gdown==6.5.1
+gitdb==4.0.12
+gitpython==3.2.1
+gymnasium==0.29.1
+h5py==3.16.0
+idna==3.20
+imageio==2.38.0
+imageio-ffmpeg==0.8.1
+numpy==1.26.4
+opencv-python==4.11.0.86
+opencv-python-headless==4.10.0.84
+pillow==12.3.0
+psutil==7.2.2
+pysocks==1.7.1
+pyyaml==6.0.3
+requests==2.34.2
+rtree==1.4.1
+ruckig==0.19.4
+sapien==2.2.2
+scipy==1.15.3
+setuptools==70.3.0
+smmap==5.0.3
+soupsieve==2.10
+tabulate==0.10.0
+tqdm==4.70.1
+transforms3d==0.4.2
+trimesh==5.2.0
+typing-extensions==4.16.0
+urllib3==2.8.0

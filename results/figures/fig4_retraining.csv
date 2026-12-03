@@ -1,0 +1,9 @@
+quantity,group,segments,seed,change_pp
+failure_after_approach_push,R1,wait,1,-13.5
+failure_after_approach_push,R1,wait,2,-31.4
+failure_after_approach_push,R2,no_wait,1,-12.5
+failure_after_approach_push,R2,no_wait,2,-5.0
+success_without_pushes,R1,wait,1,-12.8
+success_without_pushes,R1,wait,2,-27.2
+success_without_pushes,R2,no_wait,1,-28.8
+success_without_pushes,R2,no_wait,2,-10.4

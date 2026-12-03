@@ -1,0 +1,7 @@
+# Main environment (Python 3.10 or 3.11): orchestrator, residual training, analysis, tables and figures.
+# torch (2.7.1, CPU build) is installed by scripts/setup_main.sh.
+# numpy stays below 2 so that arrays can be exchanged with the simulator environment (numpy 1.22 on Python 3.8).
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.5
+tomli==2.4.1

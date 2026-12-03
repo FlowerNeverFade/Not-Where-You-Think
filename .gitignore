@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+/configs/machine.toml
+/runs/
+/out/
+/data/
+# what the setup steps of the README create inside the clone
+/envs/*/
+/src/
+/checkpoints/
